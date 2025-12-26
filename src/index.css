@@ -1,0 +1,29 @@
+@import "tailwindcss" important;
+
+@import "tailwindcss";
+@plugin "./hero.js";
+/* Note: You may need to change the path to fit your project structure */
+@source '../../node_modules/@heroui/theme/dist/**/*.{js,ts,jsx,tsx}';
+@custom-variant dark (&:is(.dark *));
+
+.font {
+  font-size: 15px;
+}
+.color {
+  background-color: #2c3e50;
+}
+/* i::after {
+  content: "";
+  background-color: aquamarine;
+  position: absolute;
+  height: 30px;
+  width: 30px;
+  top: 100%;
+  bottom: 100%;
+  left: 0%;
+  right: 0%;
+} */
+.active {
+  background-color: #1abc9c;
+  border-radius: 4px;
+}
